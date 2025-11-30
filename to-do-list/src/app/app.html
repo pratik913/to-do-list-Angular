@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <form [formGroup]="tempForm" (ngSubmit)="Onsubmit()">
+  <input type="text" placeholder="Enter text here" formControlName="myInput">
+  <button onclick="Onsubmit()">Submit</button>
+    @for (item of myArray; track item; let i = $index) {
+    <p>{{i+1+". "}}{{item}}</p>
+  }
+  </form>
+</body>
+
+</html>
